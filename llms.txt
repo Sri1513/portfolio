@@ -21,4 +21,5 @@
 ## Optional
 - [GitHub Profile](https://github.com/Sri1513): Open-source repositories, MCP servers, and data engineering pipelines.
 - [LinkedIn Profile](https://www.linkedin.com/in/sri-omkar-58r4r4r8): Professional network and career updates.
+- [Databricks Certified Data Engineer Professional](https://credentials.databricks.com/7c94842e-e9d8-47b6-9e4c-b4dc21060d4b#acc.qFTuo0sM): Verified active Databricks Professional certification (issued Dec 2026, valid through Dec 2028).
 - [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/019a192d-fb81-4a58-a612-a1226630e8e5/public_url): Verified active AWS credential via Credly.
