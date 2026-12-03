@@ -1,0 +1,155 @@
+# Sri Omkar Dumpa (Sri Omkar D) — Senior Data Engineer & Agentic AI Engineer
+
+> Senior Data Engineer with 7+ years of experience building enterprise ETL pipelines, leading legacy-to-cloud migrations (IBM DataStage, SSIS, Ab Initio → AWS/Azure/GCP, PySpark, Databricks, Snowflake), and shipping production LLM / Model Context Protocol (MCP) agent systems behind human review gates.
+
+- **Website:** https://sriomkar.com/
+- **Curated AI Index:** https://sriomkar.com/llms.txt
+- **Resume (PDF):** https://docs.google.com/document/d/1P_CFO9zbBaTXblXYCF_Cz2CsrN6eCrP9/export?format=pdf
+- **GitHub:** https://github.com/Sri1513
+- **LinkedIn:** https://www.linkedin.com/in/sri-omkar-58r4r4r8
+- **Email:** sri.omkar.d@gmail.com
+- **Status:** Open to Senior Data Engineer roles — data platforms & AI systems (United States)
+
+---
+
+## Executive Summary
+
+I'm **Sri Omkar D** (Sri Omkar Reddy Dumpa), a Senior Data Engineer with 7+ years building enterprise ETL pipelines and cloud migrations — DataStage, SSIS, PySpark, and AWS-native platforms.
+
+What I build now is LLM systems in production: my own job hunt runs on an AI-agent platform I built — fit scoring and tailored resumes over 2,300+ tracked jobs, WhatsApp outreach, and an MCP-served platform on quota-aware Gemini→Groq failover. A human reviews every outbound action before it leaves the system.
+
+**Shipped, not demoed:**
+- AI-agent job platform (MCP-served): https://mcp.sriomkar.com · https://jobs.sriomkar.com
+- Self-hosted LLM lab: https://llm.sriomkar.com
+- Production RAG (pgvector) + LangGraph agents: https://github.com/Sri1513/de-job-intelligence
+- Interactive Countdown Lock Screen walkthrough: https://sriomkar.com/countdown-lock-screen/
+- ShipGate (Atlassian Forge Pre-Deploy Gate & Rollback Governor): https://sriomkar.atlassian.net
+
+---
+
+## Key Metrics
+
+- **7+ Years** — Enterprise Data Engineering Experience
+- **25–30%** — Daily Batch Runtime Reduction (Databricks / PySpark)
+- **30–40%** — Pipeline Rerun Effort Reduction (Modular, restartable stages)
+- **50%** — Nightly Load Runtime Cut at Optum (7:30 AM → 3:00 AM)
+- **35–40%** — Financial Pipeline Runtime Cut via Spark Skew Mitigation
+- **2,300+** — Jobs Tracked End-to-End in Production AI-Agent Platform
+
+---
+
+## 01. Architectural Case Studies
+
+### 1. de-job-intelligence — An AI-Agent Platform That Runs My Own Job Hunt (Flagship Project)
+- **Category:** Data Platform · Production System
+- **Highlights:** 2,300+ jobs tracked · 12+ MCP tools live · pgvector retrieval + LangGraph agents, on a $0 budget
+- **Problem:** Tracking 2,300+ job postings across LinkedIn, Indeed, and Dice by hand, with no fit signal and no memory between roles.
+- **Build:** A production pipeline — JobSpy ingestion into PostgreSQL, fit scoring, resume tailoring via a LangGraph graph, and a hand-rolled Starlette JSON-RPC 2.0 MCP server exposing tools over pgvector retrieval. Gemini drafts with Groq failover when quota hits.
+- **Proof it works:** Staged, scored, and tailored every application in this hunt — including the Quantiphi Technical Architect resume built from its own data.
+- **Discipline:** Deterministic rules where a model would guess — a glossary that stopped the local model calling MCP "Microsoft Certified Professional", temperature 0.0.
+- **Flow:** `Ingestion → PostgreSQL (Psycopg 3 Pool) → Fit Scoring → Tailored Resume → MCP API / Dashboard`
+- **Stack:** PostgreSQL, Psycopg 3, pgvector, LangGraph, Starlette, Model Context Protocol (MCP), Docker, GitHub Actions
+- **Links:**
+  - Live Demo: https://jobs.sriomkar.com
+  - MCP Server: https://mcp.sriomkar.com
+  - Interactive Lock Screen Pipeline Map: https://sriomkar.com/countdown-lock-screen/
+  - Repository: https://github.com/Sri1513/de-job-intelligence
+
+### 2. Legacy ETL Modernization: Ab Initio → AWS
+- **Category:** ETL Modernization · Legacy → Cloud
+- **Overview:** Reverse-engineered legacy Ab Initio ETL workflows — mapping job dependencies and embedded business logic — and re-platformed them onto AWS-native services. Rebuilt transformations in PySpark, organized the S3 data lake across raw, cleansed, and curated layers, cataloged every asset in Glue Data Catalog, and held each pipeline to source-to-target reconciliation before decommissioning the legacy jobs.
+- **Migration Flow:** `Ab Initio Analysis → PySpark Rebuild → S3 Raw/Cleansed/Curated → Glue Catalog → Redshift`
+- **Stack:** Ab Initio, PySpark, AWS S3, Glue Data Catalog, Redshift, Airflow
+- **Outcome:** Legacy decommissioned · parity verified · audit-ready
+
+### 3. IoT Fleet Telemetry & Asset Engine
+- **Category:** Streaming Lakehouse · Near-Real-Time
+- **Overview:** Ingested high-frequency JSON/XML telemetry payloads from 50,000+ rental units via Apache Kafka and AWS Kinesis. Orchestrated Databricks Structured Streaming with Auto Loader and Delta Live Tables (DLT) into Medallion (Bronze/Silver/Gold) layers under Unity Catalog governance, feeding curated layers for operational Qlik Sense dashboards.
+- **Pipeline:** `Kafka + Kinesis → Databricks Structured Streaming → Auto Loader / DLT → Medallion (Bronze/Silver/Gold) → Qlik Sense`
+- **Stack:** Apache Kafka, AWS Kinesis, Databricks, Delta Live Tables, Unity Catalog, PySpark, AWS S3
+- **Outcome:** 25–30% reduction in daily batch runtimes
+
+### 4. Spark Catalyst & Skew Mitigation
+- **Category:** Spark Tuning · Performance Study
+- **Overview:** Benchmarked high-volume banking compliance jobs suffering from partition skew and shuffle overhead. Resolved bottlenecks via Spark UI analysis, salting keys, Adaptive Query Execution (AQE), and broadcast hash joins.
+- **Optimization:** `Anti-Join Appends + Data Salting + AQE`
+- **Stack:** Spark UI, AQE, Data Salting, Redshift
+- **Outcome:** 35–40% batch runtime reduction
+
+### 5. Asynchronous ERP Ingestion Engine
+- **Category:** Ingestion Framework · Enterprise ERP
+- **Overview:** Architected an API-driven extraction framework using Python, FastAPI, and SQLAlchemy to ingest multi-source enterprise client ERP files, enforcing strict schema validation and staging to Azure Data Lake Storage Gen2. Also supported cross-cloud Lakehouse replatforming from Azure Databricks and ADLS Gen2 to Databricks on GCP and Google Cloud Storage via Storage Transfer Service, with event feeds moving from Azure Event Hubs and Kafka to GCP Pub/Sub.
+- **Stack Flow:** `FastAPI → ADLS Gen2 → Azure Databricks → GCP/GCS via Storage Transfer Service; Event Hubs/Kafka → Pub/Sub → Snowflake`
+- **Stack:** FastAPI, ADLS Gen2, Snowflake, Terraform, GitHub Actions, Google Cloud Storage
+- **Outcome:** Source-to-target reconciliation checks on every load
+
+### Additional Shipped Systems
+- **Countdown Lock Screen ("Deadline, On Lock"):** https://sriomkar.com/countdown-lock-screen/ — Autonomous 8-stage job-hunt pipeline (Scrape → Store → Score → Tailor → Deadline → Serve → Advance → Display) serving a live countdown endpoint (`/lockscreen` and `/api/lockscreen/current`) operated with Gemini and MCP tools, paired with an Android wallpaper app.
+- **ShipGate:** https://sriomkar.atlassian.net — Atlassian Forge application for Jira and Confluence implementing a Pre-Deploy Gate and Real-Time Post-Deploy Rollback Governor.
+- **Self-Hosted LLM Gateway:** https://llm.sriomkar.com — Local inference infrastructure running `llama.cpp` and Open WebUI on Oracle Cloud VMs behind Cloudflare Tunnels.
+
+### Debugged in Production
+- **MCP hallucination:** A local 3B model flagged a job description as requiring "Microsoft Certified Professional" — fixed with deterministic glossary injection and temperature `0.0`; the model now resolves MCP correctly.
+- **Herc skew fix:** One Spark task hung 45 min while 199 finished in under 2 — caused by null `equipment_id` skew; salting + adaptive skew join cut runtime 25–30%.
+
+---
+
+## 02. Professional Experience
+
+### Data Engineer @ Optum
+*Oct 2025 – Present · Florida, USA · Analytics & Reporting Platform*
+- Led the end-to-end migration of 30+ legacy ETL workflows (12 SSIS, 22 IBM DataStage) into AWS Glue, PySpark, Lambda, S3, and Redshift.
+- Cut nightly load runtime 50% (7:30 AM → 3:00 AM) via re-partitioning and query tuning — dashboards refresh before the business day.
+- Enforced HIPAA and HITRUST compliance with PHI masking, RBAC, and end-to-end lineage across healthcare pipelines.
+- Built real-time Kafka CDC ingestion from SQL Server and PostgreSQL sources into cloud raw zones, with automated schema-drift checks.
+- Signed off production cutovers with parallel dual-run validation, row-count parity, and column-by-column regression testing.
+- Automated manual workflows with Python/PySpark: data archiving, schema validation for nested inputs, and failure alerting.
+
+### Data Engineer @ Akkodis (Herc Rentals Inc.)
+*Nov 2024 – Sep 2025 · Florida, USA · Fleet & Rental Data Platform*
+- Built Python ingestion from RentalMan, AS400, Oracle OLTP, and Teradata into an AWS S3 data lake.
+- Near-real-time telematics pipelines (Kinesis + Databricks Streaming) for GPS, engine, and fuel JSON/XML payloads.
+- PySpark/Spark SQL pipelines in Databricks — cut daily batch runtimes 25–30% via partition tuning and incremental loads.
+- Cut pipeline rerun effort 30–40% with modular, restartable stages and curated intermediate outputs.
+- Validation and reconciliation checks (counts, dupes, nulls) before business reporting; Airflow orchestration.
+
+### Data Engineer @ Quess Corp (Blue Yonder India Pvt Ltd.)
+*June 2022 – July 2023 · India · Supply Chain Optimization*
+- Engineered high-throughput Azure Databricks pipelines, reducing batch transformation runtimes by 25–30% through unified PySpark transformations.
+- Built custom Python, FastAPI, and SQLAlchemy ingestion frameworks to ingest complex ERP payloads safely into ADLS Gen2.
+- Optimized Snowflake and Exasol analytical layers via advanced query profiling, partition tuning, and SQL performance tuning.
+- Managed orchestration workflows using Airflow alongside secure Terraform-deployed Azure environments (Key Vault, RBAC).
+
+### Data Engineer @ Trigent Software Pvt Ltd. (Accenture Solutions Pvt Ltd.)
+*Jan 2020 – June 2022 · India · Banking & Regulatory Compliance*
+- Cut runtime by 35–40% on large-scale financial pipelines by diagnosing Spark UI bottlenecks and applying data salting, AQE, and Broadcast Joins.
+- Modernized legacy Ab Initio workflows into Python-based S3 data lakes cataloged via AWS Glue Data Catalog.
+- Designed audit-ready Amazon Redshift dimensional models and structured rigorous source-to-target reconciliation checks.
+
+### ETL Developer @ Experis IT (Thomson Reuters)
+*June 2017 – Sep 2019 · India · Sales & Revenue Analytics*
+- Extracted enterprise SQL Server legacy data into S3 data lakes using Apache Sqoop on AWS EMR.
+- Built AWS Glue and PySpark pipelines to process sales, subscription, and revenue data for Redshift and Athena analytics.
+
+---
+
+## 03. Technical Competencies
+
+- **ETL & Data Integration:** IBM DataStage, Microsoft SSIS, Ab Initio, AWS Glue, SQL Server Agent, Cloud Migration, Data Mapping, SQL, T-SQL / PL-SQL
+- **Cloud & Distributed Compute:** AWS (S3, EMR, Glue, Lambda, Kinesis, Athena), Microsoft Azure (ADLS Gen2, Azure Databricks, Azure Event Hubs), Google Cloud Platform (GCP, Google Cloud Storage, Storage Transfer Service, GCP Pub/Sub), Apache Spark, PySpark, Databricks (Azure & GCP), Delta Lake, Delta Live Tables (DLT), Auto Loader, Unity Catalog, Apache Kafka
+- **Warehousing & Modeling:** PostgreSQL (Psycopg 3, pgvector), Snowflake, Amazon Redshift, Teradata, SQL Server, Star Schema, SCD Type 2, CDC, Data Lineage, Data Masking, HIPAA / HITRUST
+- **DevOps, Protocols & AI Architecture:** Model Context Protocol (MCP), Deterministic RAG, LangGraph, Starlette / Uvicorn, Python 3.12, Apache Airflow, FastAPI, Terraform, Docker, GitHub Actions
+
+---
+
+## 04. Verified Certifications
+
+- **AWS Certified Solutions Architect – Associate** — Amazon Web Services (AWS), Active Credential
+  - Verification URL: https://www.credly.com/badges/019a192d-fb81-4a58-a612-a1226630e8e5/public_url
+
+---
+
+## 05. Education
+
+- **Masters in Information Technology Management** — California Baptist University (Riverside, CA) · Graduated 2024
+- **B. Tech in Computer Science and Engineering** — Jawaharlal Nehru Technological University, Kakinada (JNTU-K, India) · Graduated 2017

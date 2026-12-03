@@ -7,23 +7,109 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <meta name="description" content="Senior Data Engineer with 7+ years of experience building enterprise ETL pipelines and leading cloud migration initiatives — IBM DataStage, SSIS, PySpark, and AWS-native data platforms.">
+    <meta name="description" content="Senior Data Engineer with 7+ years of experience building enterprise ETL pipelines, cloud data platforms (AWS, Azure, GCP, Databricks, PySpark), and production LLM / MCP agent systems.">
+    <link rel="canonical" href="https://sriomkar.com/">
+    <link rel="alternate" type="text/markdown" href="https://sriomkar.com/llms-full.txt" title="Markdown version for AI agents">
+    <link rel="alternate" type="text/plain" href="https://sriomkar.com/llms.txt" title="LLM Index">
     
     <!-- OpenGraph / Social Share Cards -->
     <meta name="author" content="Sri Omkar D">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://sriomkar.com/">
-    <meta property="og:title" content="Sri Omkar D | Senior Data Engineer">
-    <meta property="og:description" content="Explore production ETL pipelines, cloud migration architectures, and Spark performance benchmarks.">
+    <meta property="og:title" content="Sri Omkar D | Senior Data Engineer — Data Platforms &amp; AI Systems">
+    <meta property="og:description" content="Production ETL pipelines, cloud data lakehouses, Spark performance engineering, and MCP-served LLM agent systems.">
     <meta property="og:image" content="https://sriomkar.com/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Sri Omkar D — Senior Data Engineer">
     <meta property="article:author" content="https://www.linkedin.com/in/sri-omkar-58r4r4r8">
     <meta property="article:published_time" content="2026-12-01T12:00:00-05:00">
-    <meta property="article:modified_time" content="2026-12-02T21:53:00-05:00">
+    <meta property="article:modified_time" content="2026-12-02T21:45:00-08:00">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sri Omkar D | Senior Data Engineer — Data Platforms &amp; AI Systems">
+    <meta name="twitter:description" content="Production ETL pipelines, cloud data lakehouses, Spark performance engineering, and MCP-served LLM agent systems.">
     <meta name="twitter:image" content="https://sriomkar.com/og-image.png">
+
+    <!-- Structured Data (JSON-LD) for Search Engines & AI Agents -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://sriomkar.com/",
+      "dateModified": "2026-12-02T21:45:00-08:00",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://sriomkar.com/#person",
+        "name": "Sri Omkar Reddy Dumpa",
+        "alternateName": ["Sri Omkar Dumpa", "Sri Omkar D", "Omkar"],
+        "jobTitle": "Senior Data Engineer & Agentic AI Engineer",
+        "description": "Senior Data Engineer with 7+ years building enterprise ETL pipelines, cloud data lakehouses, and production MCP / LLM agent systems behind human review gates.",
+        "url": "https://sriomkar.com/",
+        "image": "https://sriomkar.com/og-image.png",
+        "email": "mailto:sri.omkar.d@gmail.com",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Optum"
+        },
+        "sameAs": [
+          "https://github.com/Sri1513",
+          "https://www.linkedin.com/in/sri-omkar-58r4r4r8",
+          "https://jobs.sriomkar.com",
+          "https://mcp.sriomkar.com",
+          "https://llm.sriomkar.com"
+        ],
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "California Baptist University"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Jawaharlal Nehru Technological University, Kakinada"
+          }
+        ],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "AWS Certified Solutions Architect – Associate",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Amazon Web Services (AWS)"
+          },
+          "url": "https://www.credly.com/badges/019a192d-fb81-4a58-a612-a1226630e8e5/public_url"
+        },
+        "knowsAbout": [
+          "Data Engineering",
+          "ETL Modernization",
+          "IBM DataStage",
+          "Microsoft SSIS",
+          "Ab Initio",
+          "Apache Spark",
+          "PySpark",
+          "Databricks",
+          "Delta Lake",
+          "Delta Live Tables",
+          "Unity Catalog",
+          "Snowflake",
+          "Amazon Redshift",
+          "AWS",
+          "Microsoft Azure",
+          "Google Cloud Platform",
+          "Apache Kafka",
+          "Apache Airflow",
+          "PostgreSQL",
+          "pgvector",
+          "Model Context Protocol (MCP)",
+          "LangGraph",
+          "Agentic AI Systems",
+          "Deterministic RAG",
+          "Python",
+          "SQL",
+          "Terraform"
+        ]
+      }
+    }
+    </script>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -35,7 +121,7 @@
     <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/85 backdrop-blur-md border-b border-slate-800">
         <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
             <a href="#" class="text-base md:text-lg font-black tracking-widest text-cyan-400 font-mono">Sri Omkar D</a>
-            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+            <nav aria-label="Primary" class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
                 <a href="#projects" class="hover:text-cyan-400 transition">Case Studies</a>
                 <a href="#experience" class="hover:text-cyan-400 transition">Experience</a>
                 <a href="#skills" class="hover:text-cyan-400 transition">Skills</a>
@@ -46,8 +132,19 @@
                 <a href="mailto:sri.omkar.d@gmail.com" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold px-4 py-2 rounded-lg text-xs md:text-sm transition shadow-lg shadow-cyan-500/20">
                     Get in Touch
                 </a>
+                <button id="mobile-nav-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu"
+                    class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-700 bg-slate-900 text-slate-200 hover:text-cyan-400 hover:border-cyan-500/40 transition">
+                    <i class="fa-solid fa-bars text-sm" aria-hidden="true"></i>
+                </button>
             </div>
         </div>
+        <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="md:hidden border-t border-slate-800 bg-slate-950/95 px-6 py-4 space-y-2 text-sm font-medium text-slate-300">
+            <a href="#projects" class="block py-1.5 hover:text-cyan-400 transition">Case Studies</a>
+            <a href="#experience" class="block py-1.5 hover:text-cyan-400 transition">Experience</a>
+            <a href="#skills" class="block py-1.5 hover:text-cyan-400 transition">Skills</a>
+            <a href="#certifications" class="block py-1.5 hover:text-cyan-400 transition">Certifications</a>
+            <a href="#education" class="block py-1.5 hover:text-cyan-400 transition">Education</a>
+        </nav>
     </header>
 
     <!-- Hero Section -->
@@ -80,10 +177,10 @@
             <a href="#projects" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold px-6 py-3 rounded-xl transition shadow-lg shadow-cyan-500/20 flex items-center gap-2 text-sm md:text-base">
                 <i class="fa-solid fa-diagram-project"></i> View System Architectures
             </a>
-            <a href="https://github.com/sri1513" target="_blank" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3 rounded-xl transition flex items-center gap-2 text-sm md:text-base">
+            <a href="https://github.com/sri1513" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3 rounded-xl transition flex items-center gap-2 text-sm md:text-base">
                 <i class="fa-brands fa-github text-cyan-400"></i> GitHub
             </a>
-            <a href="https://linkedin.com/in/sri-omkar-58r4r4r8" target="_blank" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3 rounded-xl transition flex items-center gap-2 text-sm md:text-base">
+            <a href="https://linkedin.com/in/sri-omkar-58r4r4r8" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3 rounded-xl transition flex items-center gap-2 text-sm md:text-base">
                 <i class="fa-brands fa-linkedin text-blue-400"></i> LinkedIn
             </a>
             <a href="mailto:sri.omkar.d@gmail.com" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3 rounded-xl transition flex items-center gap-2 text-sm md:text-base">
@@ -92,9 +189,9 @@
         </div>
         <p class="text-sm text-slate-400 mt-6">
             Shipped, not demoed:
-            <a href="https://mcp.sriomkar.com" target="_blank" class="text-cyan-400 hover:text-cyan-300 font-medium">AI-agent job platform (MCP-served)</a> ·
-            <a href="https://llm.sriomkar.com" target="_blank" class="text-cyan-400 hover:text-cyan-300 font-medium">self-hosted LLM lab</a> ·
-            <a href="https://github.com/sri1513/de-job-intelligence" target="_blank" class="text-cyan-400 hover:text-cyan-300 font-medium">production RAG (pgvector) + LangGraph agents</a>
+            <a href="https://mcp.sriomkar.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">AI-agent job platform (MCP-served)</a> ·
+            <a href="https://llm.sriomkar.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">self-hosted LLM lab</a> ·
+            <a href="https://github.com/sri1513/de-job-intelligence" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">production RAG (pgvector) + LangGraph agents</a>
         </p>
     </section>
 
@@ -133,7 +230,7 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <!-- Project 1: Flagship Agentic Intelligence Platform -->
-            <div class="bg-slate-900/80 border border-cyan-500/30 hover:border-cyan-400 rounded-2xl p-6 transition flex flex-col justify-between group shadow-xl shadow-cyan-950/20 relative">
+            <div class="md:col-span-2 bg-slate-900/80 border border-cyan-500/30 hover:border-cyan-400 rounded-2xl p-6 transition flex flex-col justify-between group shadow-xl shadow-cyan-950/20 relative">
                 <div class="absolute -top-3 right-6 bg-cyan-500 text-slate-950 text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full tracking-wider shadow">
                     Flagship Project
                 </div>
@@ -165,18 +262,21 @@
                         <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-cyan-300">Docker</span>
                         <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-cyan-300">GitHub Actions</span>
                     </div>
-                    <div class="flex items-center justify-between pt-3 border-t border-slate-800/80">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-800/80">
                         <span class="text-xs font-semibold text-emerald-400 flex items-center gap-1.5">
                             <i class="fa-solid fa-check-circle"></i> 2,300+ jobs tracked end-to-end: ingest &rarr; score &rarr; tailor &rarr; track
                         </span>
-                        <div class="flex items-center gap-4">
-                            <a href="https://jobs.sriomkar.com" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
+                        <div class="flex flex-wrap items-center gap-4">
+                            <a href="https://jobs.sriomkar.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
                                 Live Demo <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
                             </a>
-                            <a href="https://mcp.sriomkar.com" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
+                            <a href="https://mcp.sriomkar.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
                                 MCP Server <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
                             </a>
-                            <a href="https://github.com/sri1513/de-job-intelligence" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
+                            <a href="/countdown-lock-screen/" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
+                                Lock Screen Flow <i class="fa-solid fa-diagram-project text-sm"></i>
+                            </a>
+                            <a href="https://github.com/sri1513/de-job-intelligence" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
                                 View Repo <i class="fa-brands fa-github text-sm"></i>
                             </a>
                         </div>
@@ -249,7 +349,7 @@
                 </div>
             </div>
 
-            <!-- Project 3: Spark Skew Tuning (Banking / Accenture) -->
+            <!-- Project 4: Spark Skew Tuning (Banking / Accenture) -->
             <div class="bg-slate-900/70 border border-slate-800 hover:border-blue-500/40 rounded-2xl p-6 transition flex flex-col justify-between group">
                 <div>
                     <div class="flex items-center justify-between text-xs text-slate-400 font-mono mb-4">
@@ -279,7 +379,7 @@
                 </div>
             </div>
 
-            <!-- Project 4: ERP Ingestion (Blue Yonder) -->
+            <!-- Project 5: ERP Ingestion (Blue Yonder) -->
             <div class="bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 rounded-2xl p-6 transition flex flex-col justify-between group">
                 <div>
                     <div class="flex items-center justify-between text-xs text-slate-400 font-mono mb-4">
@@ -526,9 +626,9 @@
                 <span class="text-cyan-400 font-mono text-xl">04.</span> Verified Certifications
             </h2>
             
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl">
                 <!-- Certificate Card: AWS SAA -->
-                <div class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition flex flex-col justify-between group">
+                <div class="bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 rounded-2xl p-6 transition flex flex-col justify-between group md:col-span-2">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-5">
                             <img src="./assets/cert-badge.png" 
@@ -547,7 +647,6 @@
                     </div>
 
                     <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                        <!-- Paste your exact public Credly URL in the href below -->
                         <a href="https://www.credly.com/badges/019a192d-fb81-4a58-a612-a1226630e8e5/public_url" 
                         target="_blank" 
                         rel="noopener noreferrer"
@@ -585,14 +684,14 @@
     <!-- Footer / Contact -->
     <footer class="py-16 border-t border-slate-800 text-center px-6">
         <h2 class="text-2xl font-bold text-white mb-3">Let's Discuss Data Engineering</h2>
-        <p class="text-slate-400 text-sm mb-6 max-w-lg mx-auto">I'm actively discussing Senior Data Engineering, ETL modernization, and Cloud Migration opportunities across the United States.</p>
+        <p class="text-slate-400 text-sm mb-6 max-w-lg mx-auto">I'm actively discussing Senior Data Engineering, ETL modernization, Cloud Migration, and AI platform opportunities across the United States.</p>
         <div class="flex justify-center gap-6 text-xl text-slate-400 mb-8">
-            <a href="mailto:sri.omkar.d@gmail.com" class="hover:text-cyan-400 transition" title="Email"><i class="fa-solid fa-envelope"></i></a>
-            <a href="tel:+19515452146" class="hover:text-cyan-400 transition" title="Phone"><i class="fa-solid fa-phone"></i></a>
-            <a href="https://linkedin.com/in/sri-omkar-58r4r4r8" target="_blank" class="hover:text-cyan-400 transition" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/sri1513" target="_blank" class="hover:text-cyan-400 transition" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:sri.omkar.d@gmail.com" class="hover:text-cyan-400 transition" title="Email" aria-label="Email Sri Omkar D"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            <a href="tel:+19515452146" class="hover:text-cyan-400 transition" title="Phone" aria-label="Call Sri Omkar D"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+            <a href="https://linkedin.com/in/sri-omkar-58r4r4r8" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition" title="LinkedIn" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/sri1513" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition" title="GitHub" aria-label="GitHub Profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
         </div>
-        <p class="text-xs text-slate-600">© 2026 Sri Omkar D. Hosted on Cloudflare Pages via <span class="text-cyan-500">sriomkar.com</span></p>
+        <p class="text-xs text-slate-600">© 2026 Sri Omkar D. Hosted on Cloudflare Pages via <span class="text-cyan-500">sriomkar.com</span> &middot; <a href="/llms.txt" class="text-slate-500 hover:text-cyan-400 transition font-mono">llms.txt</a></p>
     </footer>
 
     <!-- Ask about Omkar drawer (Workstream B) -->
@@ -757,6 +856,25 @@
                 aborter = null;
                 if (!panel.hidden) { input.focus(); }
             }
+        });
+    })();
+    </script>
+
+    <script>
+    (function () {
+        var btn = document.getElementById('mobile-nav-btn');
+        var nav = document.getElementById('mobile-nav');
+        if (!btn || !nav) { return; }
+        function setNavOpen(open) {
+            nav.hidden = !open;
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        btn.addEventListener('click', function () { setNavOpen(nav.hidden); });
+        nav.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () { setNavOpen(false); });
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && !nav.hidden) { setNavOpen(false); }
         });
     })();
     </script>
