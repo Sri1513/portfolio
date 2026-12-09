@@ -8,13 +8,14 @@
 - **GitHub:** https://github.com/Sri1513
 - **LinkedIn:** https://www.linkedin.com/in/sri-omkar-58r4r4r8
 - **Email:** sri.omkar.d@gmail.com
+- **Current Role:** Data Engineer @ Optum (Oct 2025 – Present · Florida, USA)
 - **Status:** Open to Senior Data Engineer roles — data platforms & AI systems (United States)
 
 ---
 
 ## Executive Summary
 
-I'm **Sri Omkar D** (Sri Omkar Reddy Dumpa), a Senior Data Engineer with 7+ years building enterprise ETL pipelines and cloud migrations — DataStage, SSIS, PySpark, and AWS-native platforms.
+I'm **Sri Omkar D** (Sri Omkar Reddy Dumpa), currently a **Data Engineer at Optum** with 7+ years building enterprise ETL pipelines and cloud migrations — DataStage, SSIS, PySpark, and AWS-native platforms.
 
 What I build now is LLM systems in production: my own job hunt runs on an AI-agent platform I built — fit scoring and tailored resumes over 2,300+ tracked jobs, WhatsApp outreach, and an MCP-served platform on quota-aware Gemini→Groq failover. A human reviews every outbound action before it leaves the system.
 
