@@ -19,11 +19,13 @@ I'm **Sri Omkar D** (Sri Omkar Reddy Dumpa), a Senior Data Engineer with 7+ year
 What I build now is LLM systems in production: my own job hunt runs on an AI-agent platform I built — fit scoring and tailored resumes over 2,300+ tracked jobs, WhatsApp outreach, and an MCP-served platform on quota-aware Gemini→Groq failover. A human reviews every outbound action before it leaves the system.
 
 **Shipped, not demoed:**
-- AI-agent job platform (MCP-served): https://mcp.sriomkar.com · https://jobs.sriomkar.com
-- Self-hosted LLM lab: https://llm.sriomkar.com
-- Production RAG (pgvector) + LangGraph agents: https://github.com/Sri1513/de-job-intelligence
+- Live jobs dashboard: https://jobs.sriomkar.com
+- Self-hosted LLM gateway (powering portfolio & dashboard agents): https://llm.sriomkar.com
+- MCP server (17 tools + public read-only MCP endpoint): https://mcp.sriomkar.com · https://mcp.sriomkar.com/public/mcp
+- Production Hybrid RAG (pgvector) + LangGraph agents: https://github.com/Sri1513/de-job-intelligence
 - Interactive Countdown Lock Screen walkthrough: https://sriomkar.com/countdown-lock-screen/
-- ShipGate (Atlassian Forge Pre-Deploy Gate & Rollback Governor): https://sriomkar.atlassian.net
+- Medallion Job Market Lakehouse (Spark + Delta Lake + dbt): https://github.com/Sri1513/talent-pulse-lakehouse
+- ShipGate (Atlassian Rovo Agent, Rovo MCP & Forge SQL Release-Readiness Auditor): https://github.com/Sri1513/shipgate
 
 ---
 
@@ -42,16 +44,17 @@ What I build now is LLM systems in production: my own job hunt runs on an AI-age
 
 ### 1. de-job-intelligence — An AI-Agent Platform That Runs My Own Job Hunt (Flagship Project)
 - **Category:** Data Platform · Production System
-- **Highlights:** 2,300+ jobs tracked · 12+ MCP tools live · pgvector retrieval + LangGraph agents, on a $0 budget
+- **Highlights:** 2,300+ jobs tracked · 17 MCP tools live · public read-only MCP endpoint · pgvector Hybrid RAG + LangGraph agents · 878+ automated tests · RAGAS `>= 0.85` eval gate · connected to `llm.sriomkar.com`
 - **Problem:** Tracking 2,300+ job postings across LinkedIn, Indeed, and Dice by hand, with no fit signal and no memory between roles.
-- **Build:** A production pipeline — JobSpy ingestion into PostgreSQL, fit scoring, resume tailoring via a LangGraph graph, and a hand-rolled Starlette JSON-RPC 2.0 MCP server exposing tools over pgvector retrieval. Gemini drafts with Groq failover when quota hits.
+- **Build:** A production pipeline — JobSpy ingestion into PostgreSQL, fit scoring, resume tailoring via a LangGraph graph, and a hand-rolled Starlette JSON-RPC 2.0 MCP server exposing 17 tools (plus a public read-only MCP endpoint at `mcp.sriomkar.com/public/mcp`) over pgvector Hybrid RAG retrieval. The self-hosted gateway at `llm.sriomkar.com` and quota-aware Gemini→Groq failover power the live chat agents across both `sriomkar.com` and `jobs.sriomkar.com`.
 - **Proof it works:** Staged, scored, and tailored every application in this hunt — including the Quantiphi Technical Architect resume built from its own data.
 - **Discipline:** Deterministic rules where a model would guess — a glossary that stopped the local model calling MCP "Microsoft Certified Professional", temperature 0.0.
 - **Flow:** `Ingestion → PostgreSQL (Psycopg 3 Pool) → Fit Scoring → Tailored Resume → MCP API / Dashboard`
 - **Stack:** PostgreSQL, Psycopg 3, pgvector, LangGraph, Starlette, Model Context Protocol (MCP), Docker, GitHub Actions
 - **Links:**
-  - Live Demo: https://jobs.sriomkar.com
-  - MCP Server: https://mcp.sriomkar.com
+  - Live Dashboard: https://jobs.sriomkar.com
+  - LLM Gateway: https://llm.sriomkar.com
+  - MCP Server: https://mcp.sriomkar.com (Public read-only: https://mcp.sriomkar.com/public/mcp)
   - Interactive Lock Screen Pipeline Map: https://sriomkar.com/countdown-lock-screen/
   - Repository: https://github.com/Sri1513/de-job-intelligence
 
@@ -84,9 +87,10 @@ What I build now is LLM systems in production: my own job hunt runs on an AI-age
 - **Outcome:** Source-to-target reconciliation checks on every load
 
 ### Additional Shipped Systems
-- **Countdown Lock Screen ("Deadline, On Lock"):** https://sriomkar.com/countdown-lock-screen/ — Autonomous 8-stage job-hunt pipeline (Scrape → Store → Score → Tailor → Deadline → Serve → Advance → Display) serving a live countdown endpoint (`/lockscreen` and `/api/lockscreen/current`) operated with Gemini and MCP tools, paired with an Android wallpaper app.
-- **ShipGate:** https://sriomkar.atlassian.net — Atlassian Forge application for Jira and Confluence implementing a Pre-Deploy Gate and Real-Time Post-Deploy Rollback Governor.
-- **Self-Hosted LLM Gateway:** https://llm.sriomkar.com — Local inference infrastructure running `llama.cpp` and Open WebUI on Oracle Cloud VMs behind Cloudflare Tunnels.
+- **Self-Hosted LLM Gateway (`llm.sriomkar.com`):** https://llm.sriomkar.com — Self-hosted LLM inference gateway (Cloudflare Tunnel → Open WebUI / Ollama / `llama.cpp`) powering the live AI agents connected to both the portfolio (`sriomkar.com`) and the jobs dashboard (`jobs.sriomkar.com`), paired with quota-aware Gemini→Groq failover.
+- **Talent Pulse Lakehouse:** https://github.com/Sri1513/talent-pulse-lakehouse — Plug-and-play Medallion (Bronze/Silver/Gold) lakehouse on Apache Spark 4.2 + Delta Lake 4.4 + dbt Core turning raw job postings into live market trends for `jobs.sriomkar.com`.
+- **Countdown Lock Screen ("Deadline, On Lock"):** https://sriomkar.com/countdown-lock-screen/ — Autonomous 8-stage job-hunt pipeline (Scrape → Store → Score → Tailor → Deadline → Serve → Advance → Display) serving a live countdown endpoint (`/lockscreen` and `/api/lockscreen/current`) operated with Gemini and MCP tools, paired with an Android wallpaper app (`https://github.com/Sri1513/job-lockscreen-wallpaper`).
+- **ShipGate:** https://github.com/Sri1513/shipgate (live Forge site: https://sriomkar.atlassian.net) — Atlassian Rovo Agent (`rovo:agent`), Rovo MCP (`rovo:mcp`), and Forge SQL application for Jira & Confluence delivering evidence-grounded `READY` / `BLOCKED` / `CONDITIONAL` / `UNKNOWN` release-readiness audits.
 
 ### Debugged in Production
 - **MCP hallucination:** A local 3B model flagged a job description as requiring "Microsoft Certified Professional" — fixed with deterministic glossary injection and temperature `0.0`; the model now resolves MCP correctly.

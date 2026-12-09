@@ -24,7 +24,7 @@
     <meta property="og:image:alt" content="Sri Omkar D — Senior Data Engineer">
     <meta property="article:author" content="https://www.linkedin.com/in/sri-omkar-58r4r4r8">
     <meta property="article:published_time" content="2026-12-01T12:00:00-05:00">
-    <meta property="article:modified_time" content="2026-12-03T09:50:00-08:00">
+    <meta property="article:modified_time" content="2026-12-09T09:05:00-08:00">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Sri Omkar D | Senior Data Engineer — Data Platforms &amp; AI Systems">
     <meta name="twitter:description" content="Production ETL pipelines, cloud data lakehouses, Spark performance engineering, and MCP-served LLM agent systems.">
@@ -36,7 +36,7 @@
       "@context": "https://schema.org",
       "@type": "ProfilePage",
       "url": "https://sriomkar.com/",
-      "dateModified": "2026-12-03T09:50:00-08:00",
+      "dateModified": "2026-12-09T09:05:00-08:00",
       "mainEntity": {
         "@type": "Person",
         "@id": "https://sriomkar.com/#person",
@@ -203,9 +203,10 @@
         </div>
         <p class="text-sm text-slate-400 mt-6">
             Shipped, not demoed:
-            <a href="https://mcp.sriomkar.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">AI-agent job platform (MCP-served)</a> ·
-            <a href="https://llm.sriomkar.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">self-hosted LLM lab</a> ·
-            <a href="https://github.com/sri1513/de-job-intelligence" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">production RAG (pgvector) + LangGraph agents</a>
+            <a href="https://jobs.sriomkar.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">live jobs dashboard (jobs.sriomkar.com)</a> ·
+            <a href="https://llm.sriomkar.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">self-hosted LLM gateway powering portfolio &amp; dashboard agents (llm.sriomkar.com)</a> ·
+            <a href="https://mcp.sriomkar.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">MCP server (mcp.sriomkar.com)</a> ·
+            <a href="https://github.com/sri1513/de-job-intelligence" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 font-medium">production Hybrid RAG (pgvector) + LangGraph</a>
         </p>
     </section>
 
@@ -256,15 +257,15 @@
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-cyan-400 transition">
                         de-job-intelligence — an AI-agent platform that runs my own job hunt
                     </h3>
-                    <p class="text-xs text-cyan-300/90 leading-relaxed mb-4">2,300+ jobs tracked · 12 MCP tools live · pgvector retrieval + LangGraph agents, on a $0 budget</p>
+                    <p class="text-xs text-cyan-300/90 leading-relaxed mb-4">2,300+ jobs tracked · 17 MCP tools live · public read-only MCP endpoint · pgvector Hybrid RAG + LangGraph agents · connected to llm.sriomkar.com</p>
                     <p class="text-xs text-slate-300 leading-relaxed mb-4">
                         <strong class="text-white">Problem:</strong> I was tracking 2,300+ job postings across LinkedIn, Indeed and Dice by hand, with no fit signal and no memory between roles.<br>
-                        <strong class="text-white">Build:</strong> a production pipeline — JobSpy ingestion into Postgres, fit scoring, resume tailoring via a LangGraph graph, and a hand-rolled Starlette JSON-RPC 2.0 MCP server exposing 12 tools over pgvector retrieval. Gemini drafts with Groq failover when quota hits.<br>
+                        <strong class="text-white">Build:</strong> a production pipeline — JobSpy ingestion into Postgres, fit scoring, resume tailoring via a LangGraph graph, and a hand-rolled Starlette JSON-RPC 2.0 MCP server exposing 17 tools (plus a public read-only endpoint) over pgvector Hybrid RAG retrieval. The self-hosted LLM gateway at <span class="text-cyan-300 font-mono">llm.sriomkar.com</span> and quota-aware Gemini&rarr;Groq failover power the live chat agents across both <span class="text-cyan-300 font-mono">sriomkar.com</span> and <span class="text-cyan-300 font-mono">jobs.sriomkar.com</span>.<br>
                         <strong class="text-white">Proof it works:</strong> it staged, scored and tailored every application in this hunt — including the Quantiphi Technical Architect resume built from its own data.<br>
                         <strong class="text-white">Discipline:</strong> deterministic rules where a model would guess — a glossary that stopped the local model calling MCP "Microsoft Certified Professional", temperature 0.0.
                     </p>
                     <div class="bg-slate-950 border border-slate-800/80 rounded-lg p-3 text-[11px] font-mono text-slate-400 mb-4">
-                        <span class="text-cyan-400">Flow:</span> Ingestion &rarr; PostgreSQL (Psycopg 3 Pool) &rarr; Fit Scoring &rarr; Tailored Resume &rarr; MCP API / Dashboard
+                        <span class="text-cyan-400">Flow:</span> Ingestion &rarr; PostgreSQL (Psycopg 3 Pool) &rarr; Fit Scoring &rarr; Tailored Resume &rarr; MCP API / Dashboard / llm.sriomkar.com Agents
                     </div>
                 </div>
                 <div>
@@ -282,7 +283,10 @@
                         </span>
                         <div class="flex flex-wrap items-center gap-4">
                             <a href="https://jobs.sriomkar.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
-                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
+                                Live Dashboard <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
+                            </a>
+                            <a href="https://llm.sriomkar.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
+                                LLM Gateway <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
                             </a>
                             <a href="https://mcp.sriomkar.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition">
                                 MCP Server <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
@@ -752,7 +756,7 @@
         <div class="flex items-start justify-between gap-3 px-5 pt-4 pb-3 border-b border-slate-800">
             <div>
                 <h2 class="text-base font-bold text-white">Ask about Omkar</h2>
-                <p class="text-xs text-slate-400 mt-0.5">Answers only from Omkar's profile.</p>
+                <p class="text-xs text-slate-400 mt-0.5">Live agent grounded in Omkar's profile via <span class="text-cyan-400 font-mono">llm.sriomkar.com</span> &amp; MCP.</p>
             </div>
             <button id="ask-omkar-close" type="button" aria-label="Close the Ask about Omkar panel"
                 class="text-slate-400 hover:text-white transition px-1 text-base leading-none">&times;</button>

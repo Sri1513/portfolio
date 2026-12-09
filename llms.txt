@@ -3,19 +3,21 @@
 > Senior Data Engineer and Agentic AI Engineer (7+ years) specializing in enterprise ETL modernization, cloud data lakehouses (AWS, Azure, GCP, Databricks, Snowflake), distributed PySpark pipelines, and production Model Context Protocol (MCP) / LLM agent systems.
 
 ## Core Identity & Resume
-- [Portfolio Overview](https://sriomkar.com/): Full summary, production case studies, technical stack, and career history across Optum, Akkodis (Herc Rentals), Quess Corp (Blue Yonder), Trigent Software (Accenture), and Experis IT (Thomson Reuters).
+- [Portfolio Overview](https://sriomkar.com/): Full summary, production case studies, technical stack, live AI assistant drawer, and career history across Optum, Akkodis (Herc Rentals), Quess Corp (Blue Yonder), Trigent Software (Accenture), and Experis IT (Thomson Reuters).
 - [Full Markdown Portfolio](https://sriomkar.com/llms-full.txt): Single-file complete plain-Markdown version of `sriomkar.com` (bio, metrics, case studies, production debugging notes, experience bullets, skills, certification, and education) optimized for single-GET LLM ingestion.
 - [Resume PDF](https://docs.google.com/document/d/1P_CFO9zbBaTXblXYCF_Cz2CsrN6eCrP9/export?format=pdf): Direct downloadable resume with full work history, metrics, and education (MS in Information Technology Management, California Baptist University; B.Tech in Computer Science & Engineering, JNTU-K).
 
 ## Flagship Engineering & AI Projects
-- [de-job-intelligence](https://github.com/Sri1513/de-job-intelligence): Production AI-agent job search and intelligence platform (2,300+ jobs tracked, PostgreSQL + pgvector RAG, LangGraph tailoring agents, Starlette JSON-RPC 2.0 MCP server, quota-aware Gemini→Groq failover) hosted at [jobs.sriomkar.com](https://jobs.sriomkar.com) and [mcp.sriomkar.com](https://mcp.sriomkar.com).
+- [de-job-intelligence](https://github.com/Sri1513/de-job-intelligence): Production AI-agent job search and intelligence platform (2,300+ jobs tracked, PostgreSQL + pgvector Hybrid RAG, LangGraph tailoring agents, 17-tool Starlette JSON-RPC 2.0 MCP server, public read-only MCP endpoint at [mcp.sriomkar.com/public/mcp](https://mcp.sriomkar.com/public/mcp), 878+ tests, RAGAS `>= 0.85` eval gate, quota-aware Gemini→Groq failover) hosted at [jobs.sriomkar.com](https://jobs.sriomkar.com) and [mcp.sriomkar.com](https://mcp.sriomkar.com).
+- [Self-Hosted LLM Gateway](https://llm.sriomkar.com): Self-hosted LLM inference gateway (Cloudflare Tunnel → Open WebUI / Ollama / `llama.cpp`) powering the live AI agents connected to both the portfolio ([sriomkar.com](https://sriomkar.com)) and the jobs dashboard ([jobs.sriomkar.com](https://jobs.sriomkar.com)), paired with quota-aware Gemini→Groq cloud failover.
+- [talent-pulse-lakehouse](https://github.com/Sri1513/talent-pulse-lakehouse): Plug-and-play Medallion (Bronze/Silver/Gold) lakehouse on Apache Spark 4.2 + Delta Lake 4.4 + dbt Core turning raw job postings into live market trends on [jobs.sriomkar.com](https://jobs.sriomkar.com).
 - [Countdown Lock Screen Showcase](https://sriomkar.com/countdown-lock-screen/): Interactive 8-stage pipeline walkthrough of "Deadline, On Lock" — a dynamic job-application countdown endpoint (`/lockscreen`) operated with Gemini and MCP tools.
-- [ShipGate](https://sriomkar.atlassian.net): Atlassian Forge application for Jira and Confluence implementing a Pre-Deploy Gate and Real-Time Post-Deploy Rollback Governor.
-- [Self-Hosted LLM Gateway](https://llm.sriomkar.com): Local inference infrastructure running `llama.cpp` and Open WebUI on Oracle Cloud VMs behind Cloudflare Tunnels.
+- [ShipGate](https://github.com/Sri1513/shipgate): Atlassian Rovo Agent (`rovo:agent`), Rovo MCP (`rovo:mcp`), and Forge SQL application for Jira & Confluence delivering evidence-grounded `READY` / `BLOCKED` / `CONDITIONAL` / `UNKNOWN` release-readiness audits.
 
 ## Live Endpoints & Interactive Services
-- [MCP Server](https://mcp.sriomkar.com): Hand-rolled Starlette JSON-RPC 2.0 Model Context Protocol server exposing job-intelligence tools.
-- [Job Intelligence Dashboard](https://jobs.sriomkar.com): Live web dashboard and `/lockscreen` countdown surface.
+- [Job Intelligence Dashboard](https://jobs.sriomkar.com): Live web portal displaying the job ledger, AI Skill Gap Audit, FinOps telemetry, and `/lockscreen` countdown surface.
+- [Self-Hosted LLM Gateway](https://llm.sriomkar.com): Live inference gateway serving the portfolio and dashboard agents.
+- [MCP Server](https://mcp.sriomkar.com): 17-tool Starlette JSON-RPC 2.0 Model Context Protocol server (+ public read-only surface at `https://mcp.sriomkar.com/public/mcp`).
 - [Portfolio Assistant Stream](https://jobs.sriomkar.com/api/portfolio-chat/stream): Public SSE endpoint backing the "Ask about Omkar" portfolio chat drawer.
 
 ## Optional
